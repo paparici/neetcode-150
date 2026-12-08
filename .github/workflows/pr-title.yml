@@ -20,7 +20,7 @@ jobs:
         uses: actions/checkout@v7.0.1
 
       - name: Set up uv
-        uses: astral-sh/setup-uv@v10.4.0
+        uses: astral-sh/setup-uv@v10.4.2
 
       # The title becomes the squash commit message on main, so it is validated with the same
       # commit-msg hook used locally. It is passed through an environment variable, never
